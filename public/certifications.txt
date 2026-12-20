@@ -1,0 +1,7 @@
+Certifications:
+-AWS Business Professional
+-AWS Technical Professional
+-ITIL
+-PMP
+-Architecting MS Azure Solutions
+-TOGAF 9.1

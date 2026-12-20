@@ -1,0 +1,39 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Experience from '../components/Experience.astro';
+import Skills from '../components/Skills.astro';
+import Education from '../components/Education.astro';
+import Certificates from '../components/Certificates.astro';
+import Languages from '../components/Languages.astro';
+
+import resumeData from '../data/resume.json';
+import type { Resume } from '../types';
+
+const { basics: baseBasics, work, skills, education, certificates, languages } = resumeData as Resume;
+
+// Contact details are kept out of the repo and injected at build time
+// from the CONTACT_EMAIL and CONTACT_PHONE environment variables (GitHub secrets in CI).
+const basics = {
+  ...baseBasics,
+  email: import.meta.env.CONTACT_EMAIL || undefined,
+  phone: import.meta.env.CONTACT_PHONE || undefined,
+};
+---
+
+<Layout title={`${basics.name} - ${basics.label}`}>
+	<main class="max-w-5xl mx-auto py-10 px-4 sm:px-6 lg:px-8">
+		<Hero basics={basics} />
+        <div class="space-y-6">
+            <Experience work={work} />
+            <Education education={education} />
+            {certificates && <Certificates certificates={certificates} />}
+            <Skills skills={skills} />
+            {languages && <Languages languages={languages} />}
+        </div>
+	</main>
+    
+    <footer class="text-center py-6 text-gray-500 text-sm">
+        <p>&copy; {new Date().getFullYear()} {basics.name}. Built with Astro & Tailwind CSS.</p>
+    </footer>
+</Layout>

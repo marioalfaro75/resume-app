@@ -1,0 +1,458 @@
+Job 1
+
+Executive Manager - Technology Strategy, Architecture and Delivery
+Feb 2025 - Present
+IAG
+Sydney, New South Wales, Australia
+
+Summary:
+Executive manager leading a large team of Strategists, architects as well as project delivery professionals.
+
+Highlights:
+- Accountable for the IAG Cloud and Infrastructure Strategy and roadmaps across 13 domains to support production teams deliver strategic innovation.
+- Provide solution and security architects to lead complex IT projects across IAG.
+- Ownership of the solution architecture practice across IAG.
+- Accountable for the delivery of technology/property programs and projects across Enterprise Services at IAG.
+
+Achievements:
+- Led a team of principal domain architects to establish 3 year strategies across 12 domains
+- Established a project delivery intelligent dashboard used to provide comprehensive insights for senior executive leadership on the progress and status of delivery across IAG Enterprise Services.
+- Led and advocated for the adoption of Agentic AI capabilities to automate architecture and project governance and processes as well as enhance performance of our teams.
+
+Skills:
+-Executive Management
+-IT Strategy
+-P&L Management
+-People Management
+-Advisory
+-Cybersecurity
+-IT architectures
+-Cloud Computing
+-IT Infrastructure Design
+-Generative AI
+-Agentic AI Frameworks
+-Architecture Governance
+-Project Delivery
+-Data Center Infrastructure
+-Networking
+-Observability
+-AIOps
+
+Job 2
+
+Executive Manager - Delivery Technology Services and Security Architecture
+Dec 2023 - Jan 2025
+IAG
+Sydney, New South Wales, Australia
+
+Summary:
+Executive manager leading a large team of cyber and infrastructure architects as well as project delivery professionals.
+
+Highlights:
+- Accountable for the IAG Cloud and Infrastructure Strategy and roadmaps across 12 domains to support production teams deliver strategic innovation.
+- Accountable for the secure by design control across IAG which defines the security baseline with which we build our solutions.
+- Provide solution and security architects to lead complex IT projects across IAG.
+- Ownership of the solution architecture practice across IAG.
+- Accountable for the delivery of Programs and Projects across Enterprise Services at IAG.
+
+Achievements:
+- Established a strategy lifecycle management process used to support agile product teams develop a long-term strategy for their products and thoughtfully plan continuous improvement through a quarterly planning cycle.
+- Established GenAI RAG based security architecture co-pilot to accelerate secure by design assessments.
+- Led the establishment of IAG's solution architecture practice focusing on the patternisation of key cloud and infrastructure components across IAG.
+
+Skills:
+-Executive Management
+-IT Strategy
+-P&L Management
+-People Management
+-Advisory
+-Cybersecurity
+-IT architectures
+-Cloud Computing
+-IT Infrastructure Design
+-Generative AI
+-Architecture Governance
+-Project Delivery
+-Data Center Infrastructure
+-Networking
+-AIOps
+
+Job 3
+
+Principal Domain Architect - Cloud Platform
+Apr 2018 - Nov 2023
+IAG
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+- Established and now maintain IAG's overall cloud strategy, reference architecture and recommended practice guardrails.
+- Lead role in industrialisation of cloud across IAG.
+- Principal domain architect for Public cloud (covers AWS, Azure and GCP) and Private Cloud Compute.
+- Providing strategic guidance to all public cloud initiatives, these include:
+  - Establishment of cloud foundation and products with appropriate security controls.
+  - Provide cloud solution architecture guidance and approval through the Well Architected Reviews
+  - Architecture lead in cloud workload migrations
+  - Establishment of cloud operational model for assisted and autonomous teams
+  - Establishment of cloud governance
+- Established a repeatable process (Cloud Adoption Framework) to enable "fast and safe" migration of workloads to the public cloud.
+- Lead role in a 30in50 migration project to cloud (30 apps in 50 days)
+- Lead governance role in reviewing and approving the architecture for IAG's key core systems including:
+  - Policy, Billing and Claims Guidewire on AWS,
+  - Financial core SAP HANA system on Azure,
+  - Key Data Analytics and ML Platform on GCP and several key digital front end systems.
+- Provide direction and guidance to digital and traditional teams designing SaaS, PaaS and IaaS solutions in public cloud
+- Member of several cloud governance forums to advise and approve solutions
+- Providing guidance to strategic projects utilising cloud to re-imagine the business
+- Provide guidance to strategic projects and product teams on functional and non-functional requirements gathering and validation
+- Interact with several product teams as an advisor through the IAG Product management and planning framework
+- Defined Well managed product KPIs to measure product effectiveness
+- Involvement in work related to communicating with APRA within the Financial Industry space
+- Providing advice and guidance in automation of security assurance and adoption of continuous compliance
+
+Achievements:
+
+Skills:
+-Domain Architecture
+-Public Cloud
+-Cloud Applications
+-Cloud Security
+-Amazon Web Services (AWS)
+-Microsoft Azure
+-Google Cloud Platform (GCP)
+-Containerization
+-Kubernetes
+-Architecture Governance
+-Architectural Design
+-Linux
+-System Architecture
+-Generative AI
+-Data Center Infrastructure
+-VMware
+
+Job 4
+
+Independent Entrepreneur - Self Employed
+Mar 2017 - Dec 2018
+Various Startup Companies
+Houston, Sydney
+
+Summary:
+
+Highlights:
+- Founder of a fitness mobile application for personal trainers
+- Founder of a Web App hosting startup
+- Founder & CEO of ZeroCode Solutions driving sales into the Asia Pacific region a No-code startup
+
+Skills:
+-Entrepreneurship
+-Start-up Ventures
+-Business Ownership
+-Low-Code Development Platforms
+-E-Commerce
+-Software Development
+-DevOps
+-Self-employment
+
+Job 5
+
+Principal Cloud Solution Architect
+Jun 2017 - Apr 2018
+Woolworths Group
+Bella Vista, NSW, Australia
+
+Summary:
+
+Highlights:
+- Lead the strategy, design and delivery of a large scale Azure cloud based IoT solution to all 3,000 plus Woolworth's locations
+- Lead the strategy, design and delivery of a large scale Virtual Reality Training system based on Azure PaaS cloud technology.
+- Provided cloud architectural advise to Woolworths X initiatives
+- Develop overall end-to-end solution for cloud projects.
+- Lead extensive analytical work to gather business and technical requirements at a functional and non-functional level.
+- Engage with the business at varying levels, as a trusted adviser to assist in making appropriate strategic and tactical project decisions.
+- Lead the end-to-end solution design process and the quality of its output
+- Engage with lead vendors and partners.
+- Influence business stakeholders, project teams, project leadership and delivery executives.
+- Contribute to solution methodology (repeat-ability, innovation and speed).
+- Contribute to business case components such as TCO/ROI analysis for project funding gates.
+
+Achievements:
+
+Skills:
+-Software Development
+-Linux
+-Distributed Systems
+-Internet Protocol Suite (TCP/IP)
+-System Architecture
+
+Job 6
+
+Senior Pre-sales Solution Consultant
+Aug 2008 - Mar 2017
+Hewlett Packard Enterprise
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+- Over 10 years of developing enterprise wide strategies and end-to-end cloud solutions in pre-sales and delivery capacities
+- Lead Architect architecting solutions across several Finance Industry companies including Commonwealth Bank, Wetspac, Bank Of Queensland, CIMB and Deutsche Bank
+- Engage with all levels of the organisation, as a trusted advisor and key influencer to assist them in making appropriate strategic IT decisions on cloud technologies
+- Extensive experience in commercial, financial and legal aspects of outsourcing at a pre-sales and account delivery level
+- Define pre-sales win strategies, including business case development, TCO/ROI analysis and solution approach
+- Identify opportunities by working with sales and leveraging existing relationships
+- Knowledge of several industry segments and deep understanding of market prices for IT services in the outsourcing space
+- Develop the vision and maintain enterprise architectures to enable the client's business
+- Manage and lead teams of solution architects and subject matter experts to deliver on the client's business and technical requirements
+- Accountability for the end-to-end solution design process and the quality of its output
+- Advocate repeat-ability, innovation, best practices and speed to deliver
+
+Achievements:
+
+Skills:
+-Pre-Sales Technical Consulting
+-Enterprise Architecture
+-Domain Architecture
+-Architectural Design
+-Private Clouds
+-Public Cloud
+-Amazon Web Services (AWS)
+-Microsoft Azure
+-VMWare
+-OpenStack
+-Linux
+-Networking
+-SAP Products
+-Business Process Outsourcing (BPO)
+-Web Applications
+-Cloud Applications
+-IT Outsourcing
+-Offshore Outsourcing
+-ServiceNow
+
+Job 7
+
+Senior Pre-sales Solution Consultant
+Jul 2005 - Jul 2008
+Electronic Data Systems
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+- Over 10 years of developing enterprise wide strategies and end-to-end cloud solutions in pre-sales and delivery capacities
+- Lead Architect architecting solutions across several Finance Industry companies including Commonwealth Bank, Wetspac, Bank Of Queensland, CIMB and Deutsche Bank
+- Engage with all levels of the organisation, as a trusted advisor and key influencer to assist them in making appropriate strategic IT decisions on cloud technologies
+- Extensive experience in commercial, financial and legal aspects of outsourcing at a pre-sales and account delivery level
+- Define pre-sales win strategies, including business case development, TCO/ROI analysis and solution approach
+- Identify opportunities by working with sales and leveraging existing relationships
+- Knowledge of several industry segments and deep understanding of market prices for IT services in the outsourcing space
+- Develop the vision and maintain enterprise architectures to enable the client's business
+- Manage and lead teams of solution architects and subject matter experts to deliver on the client's business and technical requirements
+- Accountability for the end-to-end solution design process and the quality of its output
+- Advocate repeat-ability, innovation, best practices and speed to deliver
+
+Achievements:
+
+Skills:
+-Pre-Sales Technical Consulting
+-Enterprise Architecture
+-Domain Architecture
+-Solution Architecture
+-Architectural Design
+-Private Clouds
+-Public Cloud
+-Amazon Web Services (AWS)
+-Cloud Applications
+-VMware
+-Networking
+-Business Process Outsourcing (BPO)
+-IT Outsourcing
+-Offshore Outsourcing
+
+Job 8
+
+Enterprise Architect
+Jan 2004 - Jan 2005
+IBM Global Services
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+- Accountable for solution in terms of quality, timeliness and compliance with business and technical requirements
+- Lead Architect on several Security, Midrange and Online banking projects for Westpac
+- Provide estimates and present cost, schedule, technical risk for solution elements, both in proposals and implementation planning
+- Provide cost effective solutions
+- Assist clients and project stakeholders in making strategic IT decisions
+- Assist pre-sales and account teams with technology decisions and direction
+- Present solutions and strategy to clients
+- Mentor junior architects and handing over technical knowledge
+- Development of Migration methodology for several projects
+- Extensive use of TOGAF, PRINCE and ITIL frameworks
+
+Achievements:
+
+Skills:
+-Distributed Systems
+-Linux
+-System Architecture
+-Active Directory
+-Linux Server
+-Networking
+-IBM Mainframe
+-IBM iSeries
+-IBM AIX
+-IBM Tivoli
+-Architecture Governance
+-Enterprise Architecture
+-Domain Architecture
+
+Job 9
+
+Pre-sales Chief Technologist
+Sep 2003 - Dec 2004
+Gen-i
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+- Formulate and develop Gen-i and Client technical strategies and architectural designs
+- Designated technical design authority for projects including design reviews and approvals
+- Provide pre-sales technical advisory functions, preparation and evaluation of technical solutions.
+- Provide strategic input into technological changes where appropriate to meet business needs.
+- Trained and mentored staff on design technologies and methodologies.
+- Utilised various frameworks including TOGAF and ITIL.
+
+Achievements:
+
+Skills:
+-Distributed Systems
+-System Architecture
+-Active Directory
+-Citrix Products
+-Microsoft Exchange
+-Windows Server
+-Networking
+
+Job 10
+
+Technical Team Leader
+Mar 2002 - Aug 2003
+Rabobank
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+- Provide technical leadership to a team of architects and subject matter experts.
+- Accountability for the end-to-end delivery of several transformation projects
+
+Achievements:
+
+Skills:
+-Distributed Systems
+-Windows Server
+-Active Directory
+-Microsoft Exchange
+-Altiris
+-Windows Installer (MSI)
+-Systems Management
+
+Job 11
+
+Senior Solution Architect
+Jan 2000 - Feb 2002
+British American Tobacco
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+
+Achievements:
+
+Skills:
+-Banyan Vines
+-Novell Netware
+-Windows Server
+-Active Directory
+-Networking
+
+Job 12
+
+Solution Architect
+Feb 1998 - Jan 2000
+Rothmans of Pall Mall
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+
+Achievements:
+
+Skills:
+-Banyan Vines
+-Novell Netware
+-Windows Server
+-Active Directory
+-Networking
+
+Job 13
+
+PC & Network Administrator
+Jan 1997 - Jan 1998
+Australian Defense Industries
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+
+Achievements:
+
+Skills:
+-Banyan Vines
+-Novell Netware
+-Windows Server
+-Active Directory
+-Microsoft Exchange
+-Networking
+-Spark
+
+Job 14
+
+3rd Level Support Engineer
+Jul 1996 - Dec 1996
+Law Book Company
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+
+Achievements:
+
+Skills:
+-Windows
+-MS-DOS
+-Networking
+
+Job 15
+
+3rd Level Helpdesk Support
+Apr 1996 - Jun 1996
+Microsoft / WANG
+Sydney, New South Wales, Australia
+
+Summary:
+
+Highlights:
+
+Achievements:
+
+Skills:
+-Windows

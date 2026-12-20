@@ -1,0 +1,493 @@
+{
+  "basics": {
+    "name": "Mario Alfaro",
+    "label": "Executive Manager - Technology Strategy, Architecture & Delivery",
+    "image": "/profile.jpg",
+    "url": "https://resume.marioalfaro.com",
+    "summary": [
+      "Experienced Enterprise Cloud Architect and Chief Technologist with over 20 years of experience in IT across Asia Pacific, North America, and Europe, holding senior technical and operational leadership roles. Currently, I serve as Executive Manager - Technology Strategy, Architecture & Delivery at IAG, a multinational insurance company headquartered in Australia. I lead a team of strategists, architects, and project delivery professionals, focusing on:\n",
+      " ★ Defining and maintaining strategy and reference architectures across 13 domains within Infrastructure & Cloud, ensuring product teams have clear, aligned roadmaps.",
+      " ★ Providing Solution Architectures for core infrastructure and major platforms that are highly automated, well-architected, and secure by default.",
+      " ★ Delivering hundreds of technology projects annually, driving innovation and efficiency to help IAG deliver greater value to customers."
+    ],
+    "location": {
+      "city": "Sydney",
+      "region": "NSW",
+      "countryCode": "AU"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "Mario Alfaro",
+        "url": "https://linkedin.com/in/mario-alfaro-australia"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "IAG",
+      "position": "Executive Manager - Technology Strategy, Architecture and Delivery",
+      "url": "https://www.iag.com.au",
+      "startDate": "2025-02-01",
+      "endDate": null,
+      "summary": "Executive manager leading a large team of Strategists, architects as well as project delivery professionals.",
+      "highlights": [
+        "Accountable for the IAG Cloud and Infrastructure Strategy and roadmaps across 13 domains to support production teams deliver strategic innovation.",
+        "Provide solution architects to lead complex IT projects across IAG.",
+        "Ownership of the solution architecture practice across IAG.",
+        "Accountable for the delivery of technology/property programs and projects across Enterprise Services at IAG."
+      ],
+      "achievements": [
+        "Led a team of principal domain architects to establish 3 year strategies across 12 domains",
+        "Established a project delivery intelligent dashboard used to provide comprehensive insights for senior executive leadership on the progress and status of delivery across IAG Enterprise Services.",
+        "Led and advocated for the adoption of Agentic AI capabilities to automate architecture and project governance and processes as well as enhance performance of our teams."
+      ],
+      "keywords": [
+        "Executive Management", "IT Strategy", "P&L Management", "People Management", "Advisory", "Cybersecurity", "IT architectures", "Cloud Computing", "IT Infrastructure Design", "Generative AI", "Agentic AI Frameworks", "Architecture Governance", "Project Delivery", "Data Center Infrastructure", "Networking", "Observability", "AIOps"
+      ]
+    },
+    {
+      "name": "IAG",
+      "position": "Executive Manager - Delivery Technology Services and Security Architecture",
+      "url": "https://www.iag.com.au",
+      "startDate": "2023-12-01",
+      "endDate": "2025-01-31",
+      "summary": "Executive manager leading a large team of cyber and infrastructure architects as well as project delivery professionals.",
+      "highlights": [
+        "Accountable for the IAG Cloud and Infrastructure Strategy and roadmaps across 12 domains to support production teams deliver strategic innovation.",
+        "Accountable for the secure by design control across IAG which defines the security baseline with which we build our solutions.",
+        "Provide solution and security architects to lead complex IT projects across IAG.",
+        "Ownership of the solution architecture practice across IAG.",
+        "Accountable for the delivery of Programs and Projects across Enterprise Services at IAG."
+      ],
+      "achievements": [
+        "Established a strategy lifecycle management process used to support agile product teams develop a long-term strategy for their products and thoughtfully plan continuous improvement through a quarterly planning cycle.",
+        "Established GenAI RAG based security architecture co-pilot to accelerate secure by design assessments.",
+        "Led the establishment of IAG's solution architecture practice focusing on the patternisation of key cloud and infrastructure components across IAG."
+      ],
+      "keywords": [
+        "Executive Management", "IT Strategy", "P&L Management", "People Management", "Advisory", "Cybersecurity", "IT architectures", "Cloud Computing", "IT Infrastructure Design", "Generative AI", "Architecture Governance", "Project Delivery", "Data Center Infrastructure", "Networking", "AIOps"
+      ]
+    },
+    {
+      "name": "IAG",
+      "position": "Principal Domain Architect - Cloud Platform",
+      "url": "https://www.iag.com.au",
+      "startDate": "2018-04-01",
+      "endDate": "2023-11-30",
+      "summary": "Established and maintained IAG's overall cloud strategy, reference architecture and recommended practice guardrails.",
+      "highlights": [
+        "Established and now maintain IAG's overall cloud strategy, reference architecture and recommended practice guardrails.",
+        "Lead role in industrialisation of cloud across IAG.",
+        "Principal domain architect for Public cloud (covers AWS, Azure and GCP) and Private Cloud Compute.",
+        "Providing strategic guidance to all public cloud initiatives.",
+        "Established a repeatable process (Cloud Adoption Framework) to enable \"fast and safe\" migration of workloads to the public cloud.",
+        "Lead role in a 30in50 migration project to cloud (30 apps in 50 days)",
+        "Lead governance role in reviewing and approving the architecture for IAG's key core systems.",
+        "Provide direction and guidance to digital and traditional teams designing SaaS, PaaS and IaaS solutions in public cloud",
+        "Member of several cloud governance forums to advise and approve solutions",
+        "Providing guidance to strategic projects utilising cloud to re-imagine the business",
+        "Provide guidance to strategic projects and product teams on functional and non-functional requirements gathering and validation",
+        "Interact with several product teams as an advisor through the IAG Product management and planning framework",
+        "Defined Well managed product KPIs to measure product effectiveness",
+        "Involvement in work related to communicating with APRA within the Financial Industry space",
+        "Providing advice and guidance in automation of security assurance and adoption of continuous compliance"
+      ],
+      "achievements": [],
+      "keywords": [
+        "Domain Architecture", "Public Cloud", "Cloud Applications", "Cloud Security", "Amazon Web Services (AWS)", "Microsoft Azure", "Google Cloud Platform (GCP)", "Containerization", "Kubernetes", "Architecture Governance", "Architectural Design", "Linux", "System Architecture", "Generative AI", "Data Center Infrastructure", "VMware"
+      ]
+    },
+    {
+      "name": "Various Startup Companies",
+      "position": "Independent Entrepreneur - Self Employed",
+      "startDate": "2017-03-01",
+      "endDate": "2018-12-31",
+      "summary": "",
+      "highlights": [
+        "Founder of a fitness mobile application for personal trainers",
+        "Founder of a Web App hosting startup",
+        "Founder & CEO of ZeroCode Solutions driving sales into the Asia Pacific region a No-code startup"
+      ],
+      "achievements": [],
+      "keywords": [
+        "Entrepreneurship", "Start-up Ventures", "Business Ownership", "Low-Code Development Platforms", "E-Commerce", "Software Development", "DevOps", "Self-employment"
+      ]
+    },
+    {
+      "name": "Woolworths Group",
+      "position": "Principal Cloud Solution Architect",
+      "url": "https://www.woolworthsgroup.com.au",
+      "startDate": "2017-06-01",
+      "endDate": "2018-04-01",
+      "summary": "",
+      "highlights": [
+        "Lead the strategy, design and delivery of a large scale Azure cloud based IoT solution to all 3,000 plus Woolworth's locations",
+        "Lead the strategy, design and delivery of a large scale Virtual Reality Training system based on Azure PaaS cloud technology.",
+        "Provided cloud architectural advise to Woolworths X initiatives",
+        "Develop overall end-to-end solution for cloud projects.",
+        "Lead extensive analytical work to gather business and technical requirements at a functional and non-functional level.",
+        "Engage with the business at varying levels, as a trusted adviser to assist in making appropriate strategic and tactical project decisions.",
+        "Lead the end-to-end solution design process and the quality of its output",
+        "Engage with lead vendors and partners.",
+        "Influence business stakeholders, project teams, project leadership and delivery executives.",
+        "Contribute to solution methodology (repeat-ability, innovation and speed).",
+        "Contribute to business case components such as TCO/ROI analysis for project funding gates."
+      ],
+      "achievements": [],
+      "keywords": [
+        "Software Development", "Linux", "Distributed Systems", "Internet Protocol Suite (TCP/IP)", "System Architecture"
+      ]
+    },
+    {
+      "name": "Hewlett Packard Enterprise",
+      "position": "Senior Pre-sales Solution Consultant",
+      "url": "https://www.hpe.com",
+      "startDate": "2008-08-01",
+      "endDate": "2017-03-01",
+      "summary": "",
+      "highlights": [
+        "Over 10 years of developing enterprise wide strategies and end-to-end cloud solutions in pre-sales and delivery capacities",
+        "Lead Architect architecting solutions across several Finance Industry companies including Commonwealth Bank, Wetspac, Bank Of Queensland, CIMB and Deutsche Bank",
+        "Engage with all levels of the organisation, as a trusted advisor and key influencer to assist them in making appropriate strategic IT decisions on cloud technologies",
+        "Extensive experience in commercial, financial and legal aspects of outsourcing at a pre-sales and account delivery level",
+        "Define pre-sales win strategies, including business case development, TCO/ROI analysis and solution approach",
+        "Identify opportunities by working with sales and leveraging existing relationships",
+        "Knowledge of several industry segments and deep understanding of market prices for IT services in the outsourcing space",
+        "Develop the vision and maintain enterprise architectures to enable the client's business",
+        "Manage and lead teams of solution architects and subject matter experts to deliver on the client's business and technical requirements",
+        "Accountability for the end-to-end solution design process and the quality of its output",
+        "Advocate repeat-ability, innovation, best practices and speed to deliver"
+      ],
+      "achievements": [],
+      "keywords": [
+        "Pre-Sales Technical Consulting", "Enterprise Architecture", "Domain Architecture", "Architectural Design", "Private Clouds", "Public Cloud", "Amazon Web Services (AWS)", "Microsoft Azure", "VMWare", "OpenStack", "Linux", "Networking", "SAP Products", "Business Process Outsourcing (BPO)", "Web Applications", "Cloud Applications", "IT Outsourcing", "Offshore Outsourcing", "ServiceNow"
+      ]
+    },
+    {
+      "name": "Electronic Data Systems",
+      "position": "Senior Pre-sales Solution Consultant",
+      "startDate": "2005-07-01",
+      "endDate": "2008-07-01",
+      "summary": "",
+      "highlights": [
+        "Over 10 years of developing enterprise wide strategies and end-to-end cloud solutions in pre-sales and delivery capacities",
+        "Lead Architect architecting solutions across several Finance Industry companies including Commonwealth Bank, Wetspac, Bank Of Queensland, CIMB and Deutsche Bank",
+        "Engage with all levels of the organisation, as a trusted advisor and key influencer to assist them in making appropriate strategic IT decisions on cloud technologies",
+        "Extensive experience in commercial, financial and legal aspects of outsourcing at a pre-sales and account delivery level",
+        "Define pre-sales win strategies, including business case development, TCO/ROI analysis and solution approach",
+        "Identify opportunities by working with sales and leveraging existing relationships",
+        "Knowledge of several industry segments and deep understanding of market prices for IT services in the outsourcing space",
+        "Develop the vision and maintain enterprise architectures to enable the client's business",
+        "Manage and lead teams of solution architects and subject matter experts to deliver on the client's business and technical requirements",
+        "Accountability for the end-to-end solution design process and the quality of its output",
+        "Advocate repeat-ability, innovation, best practices and speed to deliver"
+      ],
+      "achievements": [],
+      "keywords": [
+        "Pre-Sales Technical Consulting", "Enterprise Architecture", "Domain Architecture", "Solution Architecture", "Architectural Design", "Private Clouds", "Public Cloud", "Amazon Web Services (AWS)", "Cloud Applications", "VMware", "Networking", "Business Process Outsourcing (BPO)", "IT Outsourcing", "Offshore Outsourcing"
+      ]
+    },
+    {
+      "name": "IBM Global Services",
+      "position": "Enterprise Architect",
+      "url": "https://www.ibm.com/",
+      "startDate": "2004-01-01",
+      "endDate": "2005-01-01",
+      "summary": "",
+      "highlights": [
+        "Accountable for solution in terms of quality, timeliness and compliance with business and technical requirements",
+        "Lead Architect on several Security, Midrange and Online banking projects for Westpac",
+        "Provide estimates and present cost, schedule, technical risk for solution elements, both in proposals and implementation planning",
+        "Provide cost effective solutions",
+        "Assist clients and project stakeholders in making strategic IT decisions",
+        "Assist pre-sales and account teams with technology decisions and direction",
+        "Present solutions and strategy to clients",
+        "Mentor junior architects and handing over technical knowledge",
+        "Development of Migration methodology for several projects",
+        "Extensive use of TOGAF, PRINCE and ITIL frameworks"
+      ],
+      "achievements": [],
+      "keywords": [
+        "Distributed Systems", "Linux", "System Architecture", "Active Directory", "Linux Server", "Networking", "IBM Mainframe", "IBM iSeries", "IBM AIX", "IBM Tivoli", "Architecture Governance", "Enterprise Architecture", "Domain Architecture"
+      ]
+    },
+    {
+      "name": "Gen-i",
+      "position": "Pre-sales Chief Technologist",
+      "startDate": "2003-09-01",
+      "endDate": "2004-12-01",
+      "summary": "",
+      "highlights": [
+        "Formulate and develop Gen-i and Client technical strategies and architectural designs",
+        "Designated technical design authority for projects including design reviews and approvals",
+        "Provide pre-sales technical advisory functions, preparation and evaluation of technical solutions.",
+        "Provide strategic input into technological changes where appropriate to meet business needs.",
+        "Trained and mentored staff on design technologies and methodologies.",
+        "Utilised various frameworks including TOGAF and ITIL."
+      ],
+      "achievements": [],
+      "keywords": [
+        "Distributed Systems", "System Architecture", "Active Directory", "Citrix Products", "Microsoft Exchange", "Windows Server", "Networking"
+      ]
+    },
+    {
+      "name": "Rabobank",
+      "position": "Technical Team Leader",
+      "url": "https://www.rabobank.com.au/",
+      "startDate": "2002-03-01",
+      "endDate": "2003-08-01",
+      "summary": "",
+      "highlights": [
+        "Provide technical leadership to a team of architects and subject matter experts.",
+        "Accountability for the end-to-end delivery of several transformation projects"
+      ],
+      "achievements": [],
+      "keywords": [
+        "Distributed Systems", "Windows Server", "Active Directory", "Microsoft Exchange", "Altiris", "Windows Installer (MSI)", "Systems Management"
+      ]
+    },
+    {
+      "name": "British American Tobacco",
+      "position": "Senior Solution Architect",
+      "startDate": "2000-01-01",
+      "endDate": "2002-02-01",
+      "summary": "",
+      "highlights": [],
+      "achievements": [],
+      "keywords": [
+        "Banyan Vines", "Novell Netware", "Windows Server", "Active Directory", "Networking"
+      ]
+    },
+    {
+      "name": "Rothmans of Pall Mall",
+      "position": "Solution Architect",
+      "startDate": "1998-02-01",
+      "endDate": "2000-01-01",
+      "summary": "",
+      "highlights": [],
+      "achievements": [],
+      "keywords": [
+        "Banyan Vines", "Novell Netware", "Windows Server", "Active Directory", "Networking"
+      ]
+    },
+    {
+      "name": "Australian Defense Industries",
+      "position": "PC & Network Administrator",
+      "startDate": "1997-01-01",
+      "endDate": "1998-01-01",
+      "summary": "",
+      "highlights": [],
+      "achievements": [],
+      "keywords": [
+        "Banyan Vines", "Novell Netware", "Windows Server", "Active Directory", "Microsoft Exchange", "Networking", "Spark"
+      ]
+    },
+    {
+      "name": "Law Book Company",
+      "position": "3rd Level Support Engineer",
+      "startDate": "1996-07-01",
+      "endDate": "1996-12-01",
+      "summary": "",
+      "highlights": [],
+      "achievements": [],
+      "keywords": [
+        "Windows", "MS-DOS", "Networking"
+      ]
+    },
+    {
+      "name": "Microsoft / WANG",
+      "position": "3rd Level Helpdesk Support",
+      "startDate": "1996-04-01",
+      "endDate": "1996-06-01",
+      "summary": "",
+      "highlights": [],
+      "achievements": [],
+      "keywords": [
+        "Windows"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Leadership & Management",
+      "keywords": [
+        "Executive Management",
+        "People Management",
+        "P&L Management",
+        "IT Strategy",
+        "Advisory",
+        "Project Delivery",
+        "Business Ownership",
+        "Entrepreneurship"
+      ]
+    },
+    {
+      "name": "Architecture & Design",
+      "keywords": [
+        "IT architectures",
+        "Enterprise Architecture",
+        "Domain Architecture",
+        "Solution Architecture",
+        "System Architecture",
+        "Architectural Design",
+        "Architecture Governance",
+        "IT Infrastructure Design"
+      ]
+    },
+    {
+      "name": "Cloud Technologies",
+      "keywords": [
+        "Cloud Computing",
+        "Public Cloud",
+        "Private Clouds",
+        "Cloud Applications",
+        "Cloud Security",
+        "Amazon Web Services (AWS)",
+        "Microsoft Azure",
+        "Google Cloud Platform (GCP)"
+      ]
+    },
+    {
+      "name": "Infrastructure & Systems",
+      "keywords": [
+        "Data Center Infrastructure",
+        "Networking",
+        "Linux",
+        "Linux Server",
+        "Windows Server",
+        "Active Directory",
+        "Distributed Systems",
+        "VMware",
+        "Microsoft Exchange",
+        "Internet Protocol Suite (TCP/IP)",
+        "IBM Mainframe",
+        "IBM AIX",
+        "IBM iSeries"
+      ]
+    },
+    {
+      "name": "Security & Compliance",
+      "keywords": [
+        "Cybersecurity",
+        "Cloud Security"
+      ]
+    },
+    {
+      "name": "Modern Technologies",
+      "keywords": [
+        "Generative AI",
+        "AIOps",
+        "DevOps",
+        "Containerization",
+        "Kubernetes",
+        "Low-Code Development Platforms",
+        "Software Development",
+        "Web Applications"
+      ]
+    },
+    {
+      "name": "Business & Services",
+      "keywords": [
+        "Start-up Ventures",
+        "E-Commerce",
+        "Pre-Sales Technical Consulting",
+        "IT Outsourcing",
+        "Offshore Outsourcing",
+        "Business Process Outsourcing (BPO)",
+        "ServiceNow",
+        "SAP Products",
+        "Systems Management"
+      ]
+    },
+    {
+      "name": "Legacy Technologies",
+      "keywords": [
+        "OpenStack",
+        "Citrix Products",
+        "Altiris",
+        "Windows Installer (MSI)",
+        "Banyan Vines",
+        "Novell Netware",
+        "IBM Tivoli",
+        "Spark",
+        "Windows",
+        "MS-DOS"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Charles Sturt University",
+      "url": "https://www.csu.edu.au",
+      "area": "Management (Information Technology)",
+      "studyType": "Graduate Certificate",
+      "startDate": "2008-01-01",
+      "endDate": "2010-01-01",
+      "score": "",
+      "courses": [
+        "Focus on Management in IT"
+      ]
+    },
+    {
+      "institution": "University of Technology Sydney",
+      "url": "https://www.uts.edu.au",
+      "area": "Computer Science",
+      "studyType": "Bachelor",
+      "startDate": "1993-01-01",
+      "endDate": "1996-01-01",
+      "score": "",
+      "courses": [
+        "Focus on Systems Programming"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "AWS Business Professional",
+      "date": "",
+      "issuer": "Amazon Web Services",
+      "url": ""
+    },
+    {
+      "name": "AWS Technical Professional",
+      "date": "",
+      "issuer": "Amazon Web Services",
+      "url": ""
+    },
+    {
+      "name": "ITIL",
+      "date": "",
+      "issuer": "Axelos",
+      "url": ""
+    },
+    {
+      "name": "PMP",
+      "date": "",
+      "issuer": "Project Management Institute",
+      "url": ""
+    },
+    {
+      "name": "Architecting MS Azure Solutions",
+      "date": "",
+      "issuer": "Microsoft",
+      "url": ""
+    },
+    {
+      "name": "TOGAF 9.1",
+      "date": "",
+      "issuer": "The Open Group",
+      "url": ""
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native Speaker"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Professional Working Proficiency"
+    }
+  ]
+}

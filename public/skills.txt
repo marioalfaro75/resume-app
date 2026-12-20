@@ -1,0 +1,81 @@
+Leadership & Management:
+Executive Management
+People Management
+P&L Management
+IT Strategy
+Advisory
+Project Delivery
+Business Ownership
+Entrepreneurship
+
+Architecture & Design:
+IT architectures
+Enterprise Architecture
+Domain Architecture
+Solution Architecture
+System Architecture
+Architectural Design
+Architecture Governance
+IT Infrastructure Design
+
+Cloud Technologies:
+Cloud Computing
+Public Cloud
+Private Clouds
+Cloud Applications
+Cloud Security
+Amazon Web Services (AWS)
+Microsoft Azure
+Google Cloud Platform (GCP)
+
+Infrastructure & Systems:
+Data Center Infrastructure
+Networking
+Linux
+Linux Server
+Windows Server
+Active Directory
+Distributed Systems
+VMware
+Microsoft Exchange
+Internet Protocol Suite (TCP/IP)
+IBM Mainframe
+IBM AIX
+IBM iSeries
+
+Security & Compliance:
+Cybersecurity
+Cloud Security
+
+Modern Technologies:
+Generative AI
+AIOps
+DevOps
+Containerization
+Kubernetes
+Low-Code Development Platforms
+Software Development
+Web Applications
+
+Business & Services:
+Start-up Ventures
+E-Commerce
+Pre-Sales Technical Consulting
+IT Outsourcing
+Offshore Outsourcing
+Business Process Outsourcing (BPO)
+ServiceNow
+SAP Products
+Systems Management
+
+Legacy Technologies:
+OpenStack
+Citrix Products
+Altiris
+Windows Installer (MSI)
+Banyan Vines
+Novell Netware
+IBM Tivoli
+Spark
+Windows
+MS-DOS

@@ -1,0 +1,40 @@
+---
+import type { Resume } from '../types';
+
+interface Props {
+  education: Resume['education'];
+}
+
+const { education } = Astro.props;
+
+const formatDate = (dateString: string) => {
+    if (!dateString) return '';
+    const date = new Date(dateString);
+    return date.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+};
+---
+
+<section class="bg-white dark:bg-gray-800 shadow rounded-lg p-6 sm:p-10 mb-6 transition-colors duration-300">
+  <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 pb-2 border-b border-gray-200 dark:border-gray-700">Education</h2>
+  
+  <div class="space-y-6">
+    {education.map((edu) => (
+      <div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-1">
+            <h3 class="text-lg font-semibold text-gray-900 dark:text-white">{edu.institution}</h3>
+            <span class="text-sm text-gray-500 dark:text-gray-400 font-medium">
+                {formatDate(edu.startDate)} — {formatDate(edu.endDate)}
+            </span>
+        </div>
+        <div class="text-indigo-600 dark:text-indigo-400 font-medium">{edu.studyType} in {edu.area}</div>
+        {edu.score && <div class="text-sm text-gray-500 dark:text-gray-400 mt-1">GPA: {edu.score}</div>}
+        {edu.courses && edu.courses.length > 0 && (
+             <div class="mt-2">
+                 <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Courses:</span>
+                 <span class="text-sm text-gray-600 dark:text-gray-400"> {edu.courses.join(', ')}</span>
+             </div>
+        )}
+      </div>
+    ))}
+  </div>
+</section>

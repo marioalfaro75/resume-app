@@ -1,0 +1,22 @@
+---
+import type { Resume } from '../types';
+
+interface Props {
+  languages: NonNullable<Resume['languages']>;
+}
+
+const { languages } = Astro.props;
+---
+
+<section class="bg-white dark:bg-gray-800 shadow rounded-lg p-6 sm:p-10 mb-6 transition-colors duration-300">
+  <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 pb-2 border-b border-gray-200 dark:border-gray-700">Languages</h2>
+  
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+    {languages.map((lang) => (
+      <div class="flex justify-between items-center p-3 rounded-lg bg-gray-50 dark:bg-gray-700/50">
+        <span class="font-medium text-gray-900 dark:text-white">{lang.language}</span>
+        <span class="text-sm text-gray-500 dark:text-gray-400">{lang.fluency}</span>
+      </div>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,32 @@
+---
+import type { Resume } from '../types';
+
+interface Props {
+  certificates: NonNullable<Resume['certificates']>;
+}
+
+const { certificates } = Astro.props;
+---
+
+<section class="bg-white dark:bg-gray-800 shadow rounded-lg p-6 sm:p-10 mb-6 transition-colors duration-300">
+  <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 pb-2 border-b border-gray-200 dark:border-gray-700">Certifications</h2>
+  
+  <div class="space-y-4">
+    {certificates.map((cert) => (
+      <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
+        <div>
+            <h3 class="text-base font-semibold text-gray-900 dark:text-white">
+                {cert.name}
+                {cert.url && (
+                    <a href={cert.url} target="_blank" rel="noreferrer" class="ml-2 text-indigo-600 dark:text-indigo-400 hover:underline text-xs font-normal">Verify ↗</a>
+                )}
+            </h3>
+            <div class="text-sm text-gray-600 dark:text-gray-400">{cert.issuer}</div>
+        </div>
+        <div class="text-sm text-gray-500 dark:text-gray-500 mt-1 sm:mt-0">
+            {cert.date}
+        </div>
+      </div>
+    ))}
+  </div>
+</section>

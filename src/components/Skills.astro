@@ -1,0 +1,28 @@
+---
+import type { Resume } from '../types';
+
+interface Props {
+  skills: Resume['skills'];
+}
+
+const { skills } = Astro.props;
+---
+
+<section class="bg-white dark:bg-gray-800 shadow rounded-lg p-6 sm:p-10 mb-6 transition-colors duration-300">
+  <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 pb-2 border-b border-gray-200 dark:border-gray-700">Skills Summary</h2>
+  
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    {skills.map((skillGroup) => (
+      <div>
+        <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">{skillGroup.name}</h3>
+        <div class="flex flex-wrap gap-2">
+            {skillGroup.keywords.map((keyword) => (
+                <span class="px-3 py-1 bg-indigo-50 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 text-sm font-medium rounded-full">
+                    {keyword}
+                </span>
+            ))}
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
